@@ -46,4 +46,4 @@ CLIP/BLIP weights from Hugging Face, which was blocked in the test sandbox — t
 API calls were checked against `transformers` 5.x and the Day 20 Gradio UI was
 built with stubbed models. Run those three on Colab, where the downloads work.
 
-Numbers printed in the notebooks are illustrative — they come from simulated data.
+
